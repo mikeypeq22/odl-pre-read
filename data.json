@@ -1,0 +1,302 @@
+{
+ "workspace": "228221773618853",
+ "issue_date": "December 16, 2026",
+ "compiled": "December 16, 2026",
+ "wins": {
+  "headline": "Light boards, case studies and a waiting room illustration",
+  "items": [
+   {
+    "project": "ODL Media Studio Sessions",
+    "text": "Filming with Dana went very well, and she was really excited to use the light board. Editing and sending it to her the next day."
+   },
+   {
+    "project": "FCTA Calculus I",
+    "text": "Spring Calc I coordination is finalized with fewer tutorials. Neil, Kathy and Samara are putting their drafts together for the case study going to the Numeracy journal."
+   },
+   {
+    "project": "Ultrasound Communication Video",
+    "text": "Shoutout to Colin for the waiting room illustration."
+   },
+   {
+    "project": "Reimagined Class Time, Evan Ragland",
+    "text": "A longer working session produced improved course goals, and Evan has homework: dreaming up new assessments."
+   },
+   {
+    "project": "ODL Project Reflection Report",
+    "text": "The retrospective for Hana's Korean project is done."
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "course",
+   "tag": "Course Design Corner",
+   "headline": "Seven course builds, with one flagged at risk",
+   "projects": [
+    {
+     "name": "Maximizing Mendoza",
+     "gid": "1214795652576790",
+     "author": "Annie Conaghan",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "bullets": [
+      "\"On track\" in the sense that it will get done but cutting it very very close for course launch.",
+      "Cutting Helen's networking video due to delays; Tara is filming today.",
+      "Julia will put together Canvas wireframe/Canvas"
+     ],
+     "feature": true,
+     "parrot": "dw"
+    },
+    {
+     "name": "FCTA - Calculus I",
+     "gid": "1208031566113859",
+     "author": "Kuangchen Hsu",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "bullets": [
+      "Discussed the faculty survey and finalized the Spring Calc I coordination with fewer tutorials",
+      "Checked in on the final exam before printing this week",
+      "Neil, Kathy, and Samara will put our drafts together to complete the case study for the final submission to Numeracy journal."
+     ]
+    },
+    {
+     "name": "FCTA - Physics II",
+     "gid": "1213077276586762",
+     "author": "Brianna Stines",
+     "updated": "Dec 7",
+     "status": "on_track",
+     "paras": [
+      "Team doing well. Courses continue to go well overall. They are meeting next semester but I will have sporadic attendance again."
+     ]
+    },
+    {
+     "name": "FCTA Writing and Rhetoric",
+     "gid": "1218524434604030",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "bullets": [
+      "Meeting with USEM went mostly well.",
+      "No time to debrief, so we'll pick up there in January."
+     ]
+    },
+    {
+     "name": "Summer Online 2027",
+     "gid": "1217502401824588",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "bullets": [
+      "Cleaning up our course listings and doing what we can to finalize the catalog before break",
+      "Shoring up orientation module",
+      "Will populate math courses with new orientation module and homepage before break"
+     ]
+    },
+    {
+     "name": "Stata bootcamp modules",
+     "gid": "1212638028024693",
+     "author": "Annie Conaghan",
+     "updated": "Dec 14",
+     "status": "at_risk",
+     "paras": [
+      "No new updates"
+     ]
+    },
+    {
+     "name": "Sprint - Free-Body Diagram Visualization and Mastery",
+     "gid": "1214783923511442",
+     "author": "Annie Conaghan",
+     "updated": "Aug 30",
+     "status": "on_track",
+     "paras": [
+      "No new updates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rct",
+   "tag": "Reimagining Class Time",
+   "headline": "New learning goals are being drafted with faculty",
+   "projects": [
+    {
+     "name": "RCT: Neuroscience and Behavior",
+     "gid": "1220327275511016",
+     "author": "Annie Conaghan",
+     "updated": "Nov 23",
+     "status": "on_track",
+     "paras": [
+      "No Updates"
+     ]
+    },
+    {
+     "name": "Reimagined Class Time - Evan Ragland",
+     "gid": "1219759118079097",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "paras": [
+      "We had our second meeting with Evan on Friday 12/11. We took advantage of our longer working session to draft improved course goals and set him up to hopefully spend some time dreaming about new assessments. We did a bit of wondering too."
+     ]
+    },
+    {
+     "name": "Reimagined Class Time - Angela McCarthy - USEM: Political Behavior and Public Opinion",
+     "gid": "1215987458853792",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "paras": [
+      "Had a longer working session with Angela. Drafted new, improved learning goals and took a look at some examples of what's possible to create with AI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neon",
+   "tag": "NEON and ASCEND",
+   "headline": "Debriefs, final grading and next semester prep",
+   "projects": [
+    {
+     "name": "NEON - R&E AI",
+     "gid": "1213292120696334",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "bullets": [
+      "Debriefing this week",
+      "Available to TFs for final grading",
+      "Final grades"
+     ],
+     "next": [
+      "Prepping for next semester: TF recruitment, adjustment to project, TF sessions, course adjustments for SP27"
+     ]
+    },
+    {
+     "name": "National Education Opportunities Network (NEON)",
+     "gid": "1207942229848224",
+     "author": "Annie Conaghan",
+     "updated": "Nov 30",
+     "status": "on_track",
+     "bullets": [
+      "Quran and Bible not selected by NEON for next year",
+      "Grabbing coffee with Clare Mundy (admissions) tomorrow"
+     ]
+    },
+    {
+     "name": "ASCEND Portfolio",
+     "gid": "1217793330575939",
+     "author": "Annie Conaghan",
+     "updated": "Dec 7",
+     "status": "on_track",
+     "paras": [
+      "Sonia proposed meeting with Andrew and Brian"
+     ]
+    },
+    {
+     "name": "Veterans College Math Readiness Course",
+     "gid": "1211385006360353",
+     "author": "Annie Conaghan",
+     "updated": "Oct 5",
+     "status": "on_track",
+     "paras": [
+      "Final adjustments to the Academic Letters for participants and we developed a system for these letters."
+     ]
+    },
+    {
+     "name": "ASCEND MCOB",
+     "gid": "1212343204566399",
+     "author": "Annie Conaghan",
+     "updated": "Aug 10",
+     "status": "on_track",
+     "bullets": [
+      "Course wrap up; Juliette doing a great job at SOP!",
+      "Project Close"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "tag": "Media Corner",
+   "headline": "The podcast wraps its year and the Ultrasound video nears final cuts",
+   "quote": {
+    "text": "A large personality and an even larger mustache.",
+    "by": "From the podcast update, on Thomas Tobin"
+   },
+   "projects": [
+    {
+     "name": "ODL Podcast",
+     "gid": "1208255134985064",
+     "author": "Matthew Simmons",
+     "updated": "Dec 11",
+     "status": "on_track",
+     "paras": [
+      "This week: Designed for Learning had its final recording of the year, with Thomas Tobin discussing UDL principles and the changes coming to higher ed in 2027. Tuesday, 10am. Jim has a good relationship with Thomas, who has a large personality and even larger mustache.",
+      "NDL Internal Pod: first episodes releasing in January, with regular recordings throughout 2027."
+     ],
+     "feature": true
+    },
+    {
+     "name": "ODL Media Studio Sessions",
+     "gid": "1213551317973102",
+     "author": "Derrick Patrick",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "paras": [
+      "Filming with Dana went very well, and she was really excited to use the light board! Editing and sending it to her tomorrow."
+     ]
+    },
+    {
+     "name": "Ultrasound Communication Video",
+     "gid": "1212638027964018",
+     "author": "Matthew Simmons",
+     "updated": "Dec 11",
+     "status": "on_track",
+     "bullets": [
+      "Media: Multiple final cuts are being reviewed for final approvals.",
+      "Media: The final Zoom interview is being edited and should be completed very quickly. Shoutout Colin for his work on the waiting room illustration.",
+      "Media: Shared the interview with Bailey for identifying key moments, will edit together with Ilana's answers for a single video.",
+      "Design: Mariana and Anj continue to develop and finalize the Canvas page, waiting on final files from media to build into the course."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hood",
+   "tag": "Under the Hood",
+   "headline": "Retrospectives, the internal Canvas site and a COIL check-in",
+   "projects": [
+    {
+     "name": "ODL Project Reflection Report",
+     "gid": "1207868904625413",
+     "author": "Michael Lerma",
+     "updated": "Nov 30",
+     "status": "on_track",
+     "paras": [
+      "We did the retrospective for Hana's Korean project. KC and I will chat about the Math Visualizer project sometime in the next couple of weeks. Assuming the Designing to Communicate project also goes through on Dec 7/8, we will also do a short retrospective for that project in the coming weeks as well."
+     ]
+    },
+    {
+     "name": "ODL Internal Canvas Site",
+     "gid": "1218012805723892",
+     "author": "Annie Conaghan",
+     "updated": "Nov 30",
+     "status": "on_track",
+     "paras": [
+      "Content being gathered"
+     ]
+    },
+    {
+     "name": "COIL",
+     "gid": "1207942229848229",
+     "author": "Brianna Stines",
+     "updated": "Dec 14",
+     "status": "on_track",
+     "paras": [
+      "No new updates really. Hoping to touch base with Carrie Anne before the end of the year at the end of this week."
+     ]
+    }
+   ]
+  }
+ ]
+}
