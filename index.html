@@ -151,7 +151,7 @@ function card(p,ws){
   if(p.bullets&&p.bullets.length) a.appendChild(list(p.bullets));
   if(p.next&&p.next.length){a.appendChild(el('p','lbl','Next steps')); a.appendChild(list(p.next));}
   if(p.parrot){var d=el('div','dwrow'); d.appendChild(parrot(p.parrot,'lg')); a.appendChild(d);}
-  var l=el('a','lnk','Status update in Asana \u2197'); l.href='https://app.asana.com/1/'+ws+'/project/'+p.gid+'/overview'; a.appendChild(l);
+  var l=el('a','lnk','Status update in Asana \u2197'); l.href='https://app.asana.com/1/'+ws+'/project/'+p.gid+'/overview'; l.target='_blank'; l.rel='noopener noreferrer'; a.appendChild(l);
   return a;
 }
 function head(tag,headline,count){
